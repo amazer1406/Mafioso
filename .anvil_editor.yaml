@@ -1,6 +1,15 @@
 unique_ids:
-  assets: {}
-  forms: {}
-  modules: {}
+  assets:
+    theme.css: '1796221050489854887238752.3047'
+  forms:
+    ExamplePages.Grid: '1796221050672288469527054.39044'
+    ExamplePages.Grid.Row: '179622105065614973674610.866405'
+    Home: '1796221050619945875491728.9019'
+    Layouts.BaseLayout: '1796221050504529107163305.8058'
+    Layouts.FeaturesLayout: '1796221050594631962811793.8927'
+  modules:
+    ExamplePages: '1796221050580747929357040.8556'
+    FeatureRouting: '1796221051428501509699581.5238'
+    Layouts: '1796221050464223104196471.36182'
   scripts: {}
   server_modules: {}

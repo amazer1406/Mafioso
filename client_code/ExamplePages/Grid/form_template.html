@@ -1,0 +1,7 @@
+<anvil-form layout="New_Blank_App_1.Layouts.FeaturesLayout">
+  <anvil-block slot="content">
+    <anvil-component type="DataGrid" name="grid" prop:columns='[{"id":"month","title":"Month","data_key":"month"},{"id":"sales","title":"Sales","data_key":"sales"}]'>
+      <anvil-component type="RepeatingPanel" name="rows" prop:item_template="New_Blank_App_1.ExamplePages.Grid.Row"></anvil-component>
+    </anvil-component>
+  </anvil-block>
+</anvil-form>
