@@ -1,5 +1,9 @@
 <anvil-form layout="New_Blank_App_1.ExamplePages.RoutingLayout">
   <anvil-block slot="content">
-    <anvil-component type="Label" name="intro" prop:text="Choose a page from the links at the top. Edit these Forms to start building your app."></anvil-component>
+    <anvil-component type="RichText" name="rich_text_1" prop:align="center" prop:font_size="40" prop:content="Mafioso" prop:font="chiller">
+      <anvil-component type="TextBox" name="text_box_1"></anvil-component>
+      <anvil-component type="Button" name="button_2" prop:text="button_2"></anvil-component>
+    </anvil-component>
+    <anvil-component type="LinearPanel" name="linear_panel_1" bind:tag="self.item['']"></anvil-component>
   </anvil-block>
 </anvil-form>
