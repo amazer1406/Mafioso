@@ -14,10 +14,13 @@ db_schema:
     server: full
     title: Customers
 dependencies:
-- dep_id: dep_j8gb0cxl3konb
+- config:
+    client:
+      routes_module: {value: FeatureRouting.Routes}
+  dep_id: dep_j8gb0cxl3konb
   resolution_hints: {app_id: 3PIDO5P3H4VPEMPL, name: routing, package_name: routing}
   version: {version_tag: v0.7.0}
-features: {}
+features: {custom_css: true, custom_html: true, db: true, debugging: true, git_remote: true, publish: true, routing: true, scripts: true, tables: true, ui: true, uplink_script: true, version_control: true}
 name: New Blank App 1
 package_name: New_Blank_App_1
 runtime_options:
@@ -28,6 +31,6 @@ services:
 - client_config: {enable_split: true, enable_v2: true}
   server_config: {}
   source: /runtime/services/tables.yml
-startup: {module: Home, type: form}
+startup: {module: FeatureRouting, type: module}
 startup_form: null
 uplink_visible: true

@@ -2,6 +2,7 @@
 # Run the app and click on the Grid tab to test out this example
 from ._anvil_designer import GridTemplate
 from anvil import *
+from routing import router
 import anvil.server
 import anvil.tables as tables
 import anvil.tables.query as q

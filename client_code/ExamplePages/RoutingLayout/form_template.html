@@ -1,0 +1,15 @@
+<anvil-form layout="New_Blank_App_1.Layouts.BaseLayout">
+  <anvil-block slot="title">
+    <anvil-component type="Label" name="title" prop:text="Example pages" prop:role="h1"></anvil-component>
+  </anvil-block>
+  <anvil-block slot="actions">
+    <anvil-component type="FlowPanel" name="page_links">
+      <anvil-component type="routing.router.NavLink" name="page_Home" prop:text="Home" prop:path="/"></anvil-component>
+      <anvil-component type="routing.router.NavLink" name="page_ExamplePages_Grid" prop:text="Grid" prop:path="/ExamplePages/Grid"></anvil-component>
+      <anvil-component type="routing.router.NavLink" name="page_ExamplePages_About" prop:text="About" prop:path="/ExamplePages/About"></anvil-component>
+    </anvil-component>
+  </anvil-block>
+  <anvil-block slot="content">
+    <anvil-slot name="content" placeholder="Page content"></anvil-slot>
+  </anvil-block>
+</anvil-form>
