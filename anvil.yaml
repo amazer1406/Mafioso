@@ -21,8 +21,9 @@ dependencies:
   resolution_hints: {app_id: 3PIDO5P3H4VPEMPL, name: routing, package_name: routing}
   version: {version_tag: v0.7.0}
 features: {custom_css: true, custom_html: true, db: true, debugging: true, git_remote: true, publish: true, routing: true, scripts: true, tables: true, ui: true, uplink_script: true, version_control: true}
-name: New Blank App 1
-package_name: New_Blank_App_1
+metadata: {title: Mafioso}
+name: Mafioso
+package_name: Mafioso
 runtime_options:
   client_version: '3'
   server_spec: {base: python314}
